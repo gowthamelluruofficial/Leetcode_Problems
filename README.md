@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0007-reverse-integer) |
 | [3360-stone-removal-game](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
