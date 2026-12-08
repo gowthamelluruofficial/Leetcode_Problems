@@ -1,6 +1,6 @@
 class Solution {
     public int reverse(int x) {
-        if(!(x>=(-Math.pow(2,31)) && x<=(Math.pow(2,31)-1))) return 0;
+        //if(!(x>=(-Math.pow(2,31)) && x<=(Math.pow(2,31)-1))) return 0;
         boolean neg = false;
         if(x<0) neg = true;
         x = Math.abs(x);
