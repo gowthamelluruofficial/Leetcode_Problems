@@ -1,6 +1,6 @@
 class Solution {
     public boolean isPowerOfTwo(int n) {
-        if(n==0 || n==Integer.MIN_VALUE || n==Integer.MAX_VALUE) return false;
+        if(n<=0) return false;
         String str = Integer.toBinaryString(n);
         int m = str.length();
         int ones = 0;
