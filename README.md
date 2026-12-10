@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0258-add-digits) |
+| [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/3360-stone-removal-game) |
 ## Number Theory
 |  |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0202-happy-number) |
+| [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
