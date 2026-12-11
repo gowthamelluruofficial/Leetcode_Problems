@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3360-stone-removal-game](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/3360-stone-removal-game) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
@@ -39,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0053-maximum-subarray](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0977-squares-of-a-sorted-array) |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 | [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
@@ -82,9 +86,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0053-maximum-subarray) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
