@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0283-move-zeroes) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0977-squares-of-a-sorted-array) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
