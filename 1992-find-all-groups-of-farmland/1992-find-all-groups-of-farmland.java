@@ -1,14 +1,12 @@
 class Solution {
-    static int a = -1;
-    static int b = -1;
+    int a = -1;
+    int b = -1;
     public void dfs(int[][] land, boolean[][] vis, int i, int j){
         int n = land.length;
         int m = land[0].length;
         vis[i][j] = true;
-        if(i>a || j>b){
-            a = i;
-            b = j;
-        }
+        a = Math.max(a,i);
+        b = Math.max(b,j);
         if(j+1<m && land[i][j+1]==1 && !vis[i][j+1]) dfs(land,vis,i,j+1);
         if(i+1<n && land[i+1][j]==1 && !vis[i+1][j]) dfs(land,vis,i+1,j);
     }
