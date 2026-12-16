@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0724-find-pivot-index) |
+| [0875-koko-eating-bananas](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
+| [0875-koko-eating-bananas](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0875-koko-eating-bananas) |
 ## Prefix Sum
 |  |
 | ------- |
