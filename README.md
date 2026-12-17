@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0001-two-sum) |
 | [0202-happy-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0242-valid-anagram) |
 | [1844-replace-all-digits-with-characters](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1844-replace-all-digits-with-characters) |
 ## Quicksort
 |  |
