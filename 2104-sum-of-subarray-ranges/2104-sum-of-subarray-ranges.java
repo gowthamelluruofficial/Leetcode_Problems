@@ -3,12 +3,12 @@ class Solution {
         int n = nums.length;
         long ans = 0;
         for(int i=0; i<n; i++){
-            long mx = nums[i];
-            long mn = nums[i];
+            PriorityQueue<Long> mx = new PriorityQueue<>(Collections.reverseOrder());
+            PriorityQueue<Long> mn = new PriorityQueue<>();
             for(int j=i; j<n; j++){
-                mx = Math.max(mx, nums[j]);
-                mn = Math.min(mn, nums[j]);
-                ans += mx - mn;
+                mx.add((long)nums[j]);
+                mn.add((long)nums[j]);
+                ans += (mx.peek() - mn.peek());
             }
         }
         return ans;
