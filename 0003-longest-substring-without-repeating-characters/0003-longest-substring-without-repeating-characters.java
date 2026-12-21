@@ -6,11 +6,12 @@ class Solution {
         int l = 0;
         for(int r=0; r<n; r++){
             char ch = s.charAt(r);
-            while(!hs.add(ch)){
+            while(hs.contains(ch)){
                 char c = s.charAt(l);
                 hs.remove(c);
                 l++;
             }
+            hs.add(ch);
             ans = Math.max(ans,r-l+1);
         }
         return ans;
