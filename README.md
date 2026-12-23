@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
 ## Recursion
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0152-maximum-product-subarray) |
@@ -256,4 +258,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0303-range-sum-query-immutable) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
