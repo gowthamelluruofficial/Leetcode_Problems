@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0724-find-pivot-index) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
@@ -249,10 +251,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [2104-sum-of-subarray-ranges](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0496-next-greater-element-i) |
 | [2104-sum-of-subarray-ranges](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Sliding Window
 |  |
