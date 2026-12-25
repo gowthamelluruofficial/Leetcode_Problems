@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3360-stone-removal-game](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/3360-stone-removal-game) |
@@ -298,4 +299,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0876-middle-of-the-linked-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
