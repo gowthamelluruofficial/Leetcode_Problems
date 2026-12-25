@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0509-fibonacci-number) |
 ## Array
@@ -285,4 +286,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0022-generate-parentheses) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
