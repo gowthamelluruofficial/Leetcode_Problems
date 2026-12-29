@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0867-transpose-matrix) |
 | [2295-replace-elements-in-an-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/3842-toggle-light-bulbs) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0643-maximum-average-subarray-i) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0724-find-pivot-index](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0724-find-pivot-index) |
+| [0867-transpose-matrix](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0867-transpose-matrix) |
 | [1992-find-all-groups-of-farmland](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Trie
 |  |
