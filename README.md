@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0875-koko-eating-bananas) |
 ## Prefix Sum
@@ -348,4 +349,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
