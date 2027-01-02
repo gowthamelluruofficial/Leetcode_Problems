@@ -248,10 +248,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -355,4 +357,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0278-first-bad-version) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/gowthamelluruofficial/Leetcode_Problems/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
