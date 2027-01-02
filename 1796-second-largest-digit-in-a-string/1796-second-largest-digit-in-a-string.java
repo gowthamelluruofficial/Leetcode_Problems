@@ -1,7 +1,7 @@
 class Solution {
     public int secondHighest(String s) {
-        int mx1 = Integer.MIN_VALUE;
-        int mx2 = Integer.MIN_VALUE;
+        int mx1 = -1;
+        int mx2 = -1;
         int n = s.length();
         for(int i=0; i<n; i++){
             char ch = s.charAt(i);
@@ -15,6 +15,6 @@ class Solution {
                 } 
             }
         }
-        return mx2==Integer.MIN_VALUE?-1:mx2;
+        return mx2;
     }
 }
